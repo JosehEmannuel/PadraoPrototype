@@ -1,0 +1,20 @@
+@startuml
+
+class Assinatura {
+  - nomeResponsavel : String
+  - cargo : String
+  + clone() : Assinatura
+}
+
+class Documento {
+  - titulo : String
+  - conteudo : String
+  - assinatura : Assinatura
+  + clone() : Documento
+}
+
+class Main
+
+Documento --> Assinatura
+
+@enduml
